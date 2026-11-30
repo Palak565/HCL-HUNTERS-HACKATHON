@@ -7,7 +7,9 @@ Main 3 Challenges-
 
 Contribution:
 Aastha - Worked on frontend/UI using React
+
 Palak - Worked on different schemas and api workflow
+
 Aadrash - Worked on authentication and authorisation
 
 
