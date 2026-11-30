@@ -5,6 +5,12 @@ Main 3 Challenges-
     3. Customer chatbot
 
 
+Contribution:
+Aastha - Worked on frontend/UI using React
+Palak - Worked on different schemas and api workflow
+Aadrash - Worked on authentication and authorisation
+
+
 Project Challenge - Document Verification Time 
 
 
