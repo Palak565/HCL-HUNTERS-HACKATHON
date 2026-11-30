@@ -39,6 +39,9 @@ The application follows a client-server architecture powered by React, Node.js/E
                      ▲                             ▼
                      └──────── [Validation & Data Extraction]
 
+
+
+
 >> Workflow Diagram
 
 [Upload Customer Document]
